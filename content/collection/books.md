@@ -1,7 +1,7 @@
 ---
 title: "Books by Date"
 type: "collection"
-date: "2026-11-30"
+date: "2026-12-19"
 ---
 
 **2026**
